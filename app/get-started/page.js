@@ -1,5 +1,6 @@
 'use client';
 import { useState, useRef, useEffect } from 'react';
+import { APP_STORE_URL } from '../components/app-links';
 
 const API = 'https://web-production-31dae.up.railway.app';
 
@@ -395,7 +396,7 @@ export default function GetStarted() {
               ))}
             </div>
             <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
-              <a href="https://apps.apple.com" style={{ padding: '14px 28px', borderRadius: 14, background: '#1E2740', color: '#E2E8F0', fontWeight: 600, fontSize: 14, textDecoration: 'none', fontFamily: 'inherit' }}>🍎 App Store</a>
+              <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" style={{ padding: '14px 28px', borderRadius: 14, background: '#1E2740', color: '#E2E8F0', fontWeight: 600, fontSize: 14, textDecoration: 'none', fontFamily: 'inherit' }}>🍎 App Store</a>
               <a href="https://play.google.com" style={{ padding: '14px 28px', borderRadius: 14, background: '#1E2740', color: '#E2E8F0', fontWeight: 600, fontSize: 14, textDecoration: 'none', fontFamily: 'inherit' }}>▶️ Google Play</a>
             </div>
           </div>

@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Image from 'next/image';
+import { APP_STORE_URL } from './components/app-links';
 
 const STAGES = [
   { num: '01', title: 'Answer questions', desc: '25 questions across values, goals, perspectives, and communication style. No scrolling profiles — just honest answers.', icon: '💭', color: '#8B5CF6' },
@@ -108,7 +109,7 @@ export default function Home() {
               <button key={n.id} className="nav-link" onClick={() => scrollTo(n.id)}>{n.label}</button>
             ))}
             <a href="/community" className="nav-link" style={{ textDecoration: 'none' }}>Discord</a>
-            <button className="btn-primary" style={{ padding: '10px 24px', fontSize: 13 }}>Download app</button>
+            <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" className="btn-primary" style={{ padding: '10px 24px', fontSize: 13, textDecoration: 'none', display: 'inline-block' }}>Download app</a>
           </div>
           <button className="nav-hamburger" onClick={() => setMobileNav(!mobileNav)}>
             <span /><span /><span />
@@ -119,7 +120,7 @@ export default function Home() {
             <button key={n.id} className="nav-link" onClick={() => { scrollTo(n.id); setMobileNav(false); }} style={{ textAlign: 'left', padding: '12px 0' }}>{n.label}</button>
           ))}
           <a href="/community" className="nav-link" onClick={() => setMobileNav(false)} style={{ display: 'block', textAlign: 'left', padding: '12px 0', textDecoration: 'none' }}>Discord</a>
-          <button className="btn-primary" style={{ marginTop: 8, width: '100%', padding: 12 }}>Download app</button>
+          <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" onClick={() => setMobileNav(false)} className="btn-primary" style={{ marginTop: 8, width: '100%', padding: 12, textDecoration: 'none', display: 'block', textAlign: 'center', boxSizing: 'border-box' }}>Download app</a>
         </div>
       </nav>
 
@@ -420,7 +421,7 @@ export default function Home() {
               Start from £5.99/month. Answer questions. Discover someone who helps you grow.
             </p>
             <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
-              <button className="btn-primary">🍎 App Store</button>
+              <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" className="btn-primary" style={{ textDecoration: 'none', display: 'inline-block' }}>🍎 App Store</a>
               <button className="btn-primary" style={{ background: 'linear-gradient(135deg, #22D3EE, #3B82F6)' }}>▶ Google Play</button>
             </div>
           </div>

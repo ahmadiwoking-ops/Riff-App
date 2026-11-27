@@ -87,6 +87,7 @@ export const metadata = {
   other: {
     'mobile-web-app-capable': 'yes',
     'apple-mobile-web-app-capable': 'yes',
+    'apple-itunes-app': 'app-id=6818826883',
     'apple-mobile-web-app-status-bar-style': 'black-translucent',
     'apple-mobile-web-app-title': 'Riff',
     'theme-color': '#0A0E18',

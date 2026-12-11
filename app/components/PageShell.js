@@ -41,7 +41,7 @@ export default function PageShell({ children, title, subtitle, accent }) {
             <Link href="/#how" className="nav-link">How it works</Link>
             <Link href="/#safety" className="nav-link">Safety</Link>
             <Link href="/#pricing" className="nav-link">Pricing</Link>
-            <Link href="/community" className="nav-link">Discord</Link>
+            <Link href="/community" className="nav-link">Discord</Link> <Link href="/partners" className="nav-link">Partners</Link>
             <Link href="/try-bot" className="btn-primary" style={{ padding: '10px 24px', fontSize: 14 }}>Try Riff Demo Free</Link>
           </div>
         </div>

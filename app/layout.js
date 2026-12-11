@@ -1,5 +1,4 @@
 import './globals.css';
-import LaunchBanner from './components/LaunchBanner';
 
 export const metadata = {
   metadataBase: new URL('https://riff-app.co.uk'),
@@ -190,7 +189,6 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body>
-        <LaunchBanner />
         {children}
       </body>
     </html>

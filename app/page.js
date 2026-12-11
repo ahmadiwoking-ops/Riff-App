@@ -421,8 +421,8 @@ export default function Home() {
               Start from £5.99/month. Answer questions. Discover someone who helps you grow.
             </p>
             <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
-              <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" className="btn-primary" style={{ textDecoration: 'none', display: 'inline-block' }}>🍎 App Store</a> <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" className="btn-primary" style={{ textDecoration: 'none', display: 'inline-block', marginLeft: 10 }}>▶ Google Play</a>
-              <button className="btn-primary" style={{ background: 'linear-gradient(135deg, #22D3EE, #3B82F6)' }}>▶ Google Play</button>
+              <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" className="btn-primary" style={{ textDecoration: 'none', display: 'inline-block' }}>🍎 App Store</a>
+              <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" className="btn-primary" style={{ background: 'linear-gradient(135deg, #22D3EE, #3B82F6)', textDecoration: 'none', display: 'inline-block' }}>▶ Google Play</a>
             </div>
           </div>
         </div>
